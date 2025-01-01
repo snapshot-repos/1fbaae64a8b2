@@ -1,0 +1,3 @@
+# monorepo
+
+TODO: document packages.
